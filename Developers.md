@@ -5,6 +5,8 @@ Welcome to the metamenus wiki!
 
 # Class Diagram
 
+![MetaMenusClassDiagram](images/MetaMenusClassDiagram.png)
+
 
 
 
